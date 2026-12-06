@@ -170,12 +170,8 @@ create_bind(vars.kbRecordRegion, hl.dsp.exec_cmd("caelestia record -r"))
 create_bind(vars.kbColorPicker, hl.dsp.exec_cmd("hyprpicker -a"))
 
 -- Brightness
--- create_bind("XF86MonBrightnessUp", hl.dsp.global("caelestia:brightnessUp"), locked)
--- create_bind("XF86MonBrightnessDown", hl.dsp.global("caelestia:brightnessDown"), locked)
-
--- Brightness
-create_bind("XF86MonBrightnessUp", hl.dsp.exec_cmd("brightnessctl set +5%"), locked)
-create_bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("brightnessctl set 5%-"), locked)
+create_bind("XF86MonBrightnessUp", hl.dsp.global("caelestia:brightnessUp"), locked)
+create_bind("XF86MonBrightnessDown", hl.dsp.global("caelestia:brightnessDown"), locked)
 
 
 -- Media
